@@ -1,4 +1,4 @@
-# Bite-size Prior Knowledge (with a flavor of examples!)
+# Bite-sized Prior Knowledge (with a flavor of examples!)
 
 1. When you tell your browser to go to a particular website address (URL), it goes to your internet service provider (ISP) and ask the domain name servers (DSN) for the IP address. (e.g. `www.facebook.com` can resolve into IP: `66.220.144.0`, and localhost will be your local machine with IP: `127.0.0.1`) The IP address will let you know where your request is gonna be sent to. A request can be anything from 'Gimme this page, I wanna see it' to 'Here is my username and password, let me log in!'.
 
@@ -18,13 +18,13 @@
 </html>
 ```
 
-6. If you open the .html above with a browser such as chrome, you should be able to see two words: `Hello World`. You might wonder: Where did the rest of the stuff go? Where is `<html>`? `<header>`? `<body>`? Well, if it makes you feel safer, you should be able to see the `This is title` as the title of your tab. The meanings of the tabs should come natural to you now: `<html>` is the over-arching tag, basically saying: Whatever is inside me is an HTML.
+6. If you open the .html above with a browser such as chrome, you should be able to see two words: `Hello World`. You might wonder: Where did the rest of the stuff go? Where is `<html>`? `<header>`? `<body>`? Well, at least you should be able to see the `This is title` as the title of your tab. All the `<>` symbols are called **tags**, and also **nodes**. The former is XML name, and the latter is the HTML name. Familiarize yourself with the structure of XML. HTML is simply an XML but has a list of predefined tag names, tag attribute names, etc. The meanings of the tabs should come natural to you now: `html` is the over-arching tag, basically saying: Whatever is inside me is an HTML. `header` contains all the meta-data about your page. and `body` gives you the page body.
 
-7. It is no surprise your `Hello World` at top left appear as banal as it can be: Black in color, at top-left, normal font, no borders...The fancy styles you might be after are defined by something we call: **CSS**
+7. It is no surprise your `Hello World` at top left appear as banal as it can be: Black in color, at top-left, normal font, no borders...After all, you never said anything about what its color should be, where its position on the page should be, or how big it should be. The fancy styles you might be after are defined by something we call: **CSS**
 
 8. **CSS** is a set of key-value pairs that **are applied to individual tags**. A simple example: `<body style="color:red">Hello World</body>` should make your `Hello World` red. More CSS will come later. For now, just remember it is used to determine the layout, color and size of your page elements.
 
-9. As web development progresses, people soon grow tired of static pages. There is need, as well as capacity to allow more logic processing *within* a page. For example, if someone wants to shop "Californian Banana", he may wish for the textbox to auto-complete his search at "Calif". This cannot be done with just plain HTML and CSS. To satisfy this need, Netscape invented **Javascript** for its browser (Now nobody is using Netscape anymore, but this language persisted through generations of hatred from developers and programmers, and has started to thrive)
+9. As web development progresses, people soon grow tired of static pages. There is need, as well as capacity to allow more logic processing *within* a page. For example, if someone wants to shop for "Californian Banana" on eBay, he may wish for the textbox to auto-complete his search at "Calif". This cannot be done with just plain HTML and CSS. To satisfy this need, Netscape invented **Javascript** for its browser (Now nobody is using Netscape anymore, but this language persisted through generations of hatred from developers and programmers, and has started to thrive)
 
 10. **Javascript** is invented for page interactions with elements defined in HTML. A common practice, in its early days, is to do something like: *If a button with id='submit' is clicked, verify that user has filled in all fields of the form, and if yes, submit the form to server. If no, pop up an alert.* It can of course go beyond and add, remove, alter stuff in your **HTML** nodes, e.g. change your `Hello World` into `Goodbye`.
 
