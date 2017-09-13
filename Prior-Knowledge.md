@@ -8,7 +8,7 @@
 
 4. It is called HyperText because it is (it sure is!) richer than the mundane, day-to-day, Rich Text. If you don't know what is Rich Text, Basically anything you can send via email is called Rich Text.
 
-5. HTML defines the basic syntax for this format. A simple HTML can be the following: (Copy the following text into your notepad and save it as something suffixed .html, such as HelloWorld.html)
+5. HTML defines the basic syntax for webpages. A simple HTML can be the following: (Copy the following text into your notepad and save it as something suffixed .html, such as HelloWorld.html)
 ```HTML
 <html>
     <header><title>This is title</title></header>
